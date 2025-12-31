@@ -1,4 +1,4 @@
-// thunderclan_gba_cursor.cpp
+
 #include <gba.h>
 #include <string.h>
 #include <stdio.h>
@@ -241,3 +241,4 @@ int main(){
         }
     }
 }
+
